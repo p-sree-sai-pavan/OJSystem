@@ -1,0 +1,19 @@
+{
+  "db": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "online_judge",
+    "user": "oj_user",
+    "password": "oj_pass"
+  },
+  "sandbox": {
+    "src_dir": "./sandbox/src",
+    "bin_dir": "./sandbox/bin",
+    "default_time_limit_ms": 1000,
+    "default_memory_limit_mb": 256
+  },
+  "judge": {
+    "worker_threads": 2,
+    "float_epsilon": 1e-6
+  }
+}

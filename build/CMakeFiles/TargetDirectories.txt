@@ -1,0 +1,5 @@
+/mnt/c/Users/pavan/Downloads/disc D/Projects/Judge_System/online-judge/build/CMakeFiles/oj.dir
+/mnt/c/Users/pavan/Downloads/disc D/Projects/Judge_System/online-judge/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/pavan/Downloads/disc D/Projects/Judge_System/online-judge/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/pavan/Downloads/disc D/Projects/Judge_System/online-judge/build/_deps/json-build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/pavan/Downloads/disc D/Projects/Judge_System/online-judge/build/_deps/json-build/CMakeFiles/rebuild_cache.dir
